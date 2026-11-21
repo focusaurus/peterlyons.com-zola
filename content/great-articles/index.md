@@ -4,6 +4,8 @@ title = "Great Articles I Refer to Often"
 
 This page is a list of links to articles I have found to be excellent or profound or evergreen in some important way that I want to be able to quickly share links to them and spread awareness about them.
 
+
+- [The Decoherence Trap](https://maevyn.codes/decoherence) by Kristen Maevyn
 - [Parse, Don't Validate](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/) by Alexis King
   - Insightful thoughts on the edges of a type system and modeling data
 - [Do Nothing Scripting](https://blog.danslimmon.com/2019/07/15/do-nothing-scripting-the-key-to-gradual-automation/) by Dan Slimmon
