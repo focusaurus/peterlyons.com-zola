@@ -1,8 +1,8 @@
 /* global document, hljs, Reveal */
 import Reveal from "reveal.js";
-import Markdown from "reveal.js/plugin/markdown/markdown.esm.js";
-import Highlight from "reveal.js/plugin/highlight/highlight.esm.js";
-import Notes from "reveal.js/plugin/notes/notes.esm.js";
+import Markdown from "reveal.js/plugin/markdown";
+import Highlight from "reveal.js/plugin/highlight";
+import Notes from "reveal.js/plugin/notes";
 // Full list of configuration options available at:
 // https://github.com/hakimel/reveal.js#configuration
 Reveal.initialize({

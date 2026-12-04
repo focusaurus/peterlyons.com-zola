@@ -7,10 +7,14 @@
     ],
     "module": "es2015",
     "moduleResolution": "bundler",
-    "noEmit": true
+    "noEmit": true,
+    "rootDir": ".",
+    "target": "es2022"
   },
   "exclude": [
-    "**/*.tap.ts"
+    "**/*.tap.ts",
+    "public/reveal.js",
+    "static/reveal.js"
   ],
   "extends": [
     "./tsconfig-common.json"
