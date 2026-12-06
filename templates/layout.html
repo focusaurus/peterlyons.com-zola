@@ -4,10 +4,7 @@
 <head>
   <meta charset="utf-8">
   <title>
-    {% set title = "Peter Lyons" %}
-    {% if page.title is defined and page.title -%}{% set title = page.title %}{%- endif -%}
-    {% if section.title is defined and section.title -%}{% set title = section.title %}{%- endif -%}
-    {% set title = title ~ " | Peter Lyons" %}
+    {%- set title = (section?.title or page?.title or "Peter Lyons") ~ " | Peter Lyons" -%}
     {{ title }}
   </title>
   <meta name="description" content="Peter Lyons: Pragmatism on tap">
@@ -27,14 +24,10 @@
   #}
   {% block opengraph -%}
   {# fallback default description #}
-  {% set description = "Staff Engineer, Back End" %}
-  {% if page.description is defined and page.description -%}{% set description = page.description %}{%- endif -%}
-  {% if section.description is defined and section.description -%}{% set description = section.description %}{%- endif -%}
+  {% set description = section?.description or page?.description or "Staff Engineer, Back End" %}
 
   {# fallback default image #}
-  {% set image = "https://live.staticflickr.com/65535/53715068120_7b864e2188_k_d.jpg" %}
-  {% if page.extra.image is defined and page.extra.image -%}{% set image = page.extra.image %}{%- endif -%}
-  {% if section.extra.image is defined and section.extra.image -%}{% set image = section.extra.image %}{%- endif -%}
+  {% set image = section?.extra?.image or page?.extra?.image or "https://live.staticflickr.com/65535/53715068120_7b864e2188_k_d.jpg" %}
   <!-- Twitter -->
   <meta name="twitter:site" content="@focusaurus">
   <meta name="twitter:creator" content="@focusaurus">

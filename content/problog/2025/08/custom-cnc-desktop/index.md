@@ -6,7 +6,7 @@ image = "https://photos.peterlyons.com/2025/2025-08-03-01K1RSEKDGS47KZPZD1KXNQ8H
 +++
 I built a custom desktop on a CNC router. It's a 3-layer stack of 1/2" MDF. It has recessed areas for my split keyboard and coffee mug. Cables can tunnel through the middle layer of the desk. No this is not a desktop PC, it's literally the top of a desk.
 
-{{ figureplop(url="https://photos.peterlyons.com/2025/2025-08-03-01K1RSEKDGS47KZPZD1KXNQ8H3.2048.jpg" caption="desktop view") }}
+{{ <figureplop url="https://photos.peterlyons.com/2025/2025-08-03-01K1RSEKDGS47KZPZD1KXNQ8H3.2048.jpg" caption="desktop view" /> }}
 
 ## Project Goals
 
@@ -30,16 +30,16 @@ I used basic rounded rectangles in the actual MDF with the idea of potentially w
 
 I also made a coffee holder for my favorite coffee mug. And before you point out how silly and limiting this is - don't you worry - I made an adapter so my second-favorite coffee mug fits too!
 
-{{ figureplop(url="https://photos.peterlyons.com/2025/2025-08-04-01K1T8KFK8ZD3J78HTXFESH6WB.2048.jpg" caption="Insert for my Mini coffee mug") }}
+{{ <figureplop url="https://photos.peterlyons.com/2025/2025-08-04-01K1T8KFK8ZD3J78HTXFESH6WB.2048.jpg" caption="Insert for my Mini coffee mug" /> }}
 
 
 ## Key Photos
 
-{{ figureplop(url="https://photos.peterlyons.com/2025/2025-08-03-01K1RSE3SGDCDAXC1DB6YKR6Z3.2048.jpg" caption="front view") }}
+{{ <figureplop url="https://photos.peterlyons.com/2025/2025-08-03-01K1RSE3SGDCDAXC1DB6YKR6Z3.2048.jpg" caption="front view" /> }}
 
-{{ figureplop(url="https://photos.peterlyons.com/2025/2025-08-03-01K1RSF228YCG1HG38XX11TMF2.2048.jpg" caption="looking down toward the desktop") }}
+{{ <figureplop url="https://photos.peterlyons.com/2025/2025-08-03-01K1RSF228YCG1HG38XX11TMF2.2048.jpg" caption="looking down toward the desktop" /> }}
 
-{{ figureplop(url="https://photos.peterlyons.com/2025/2025-08-03-01K1RNH3SGEAF6T0X0BC4GMDH1.2048.jpg" caption="my old setup with stock parts") }}
+{{ <figureplop url="https://photos.peterlyons.com/2025/2025-08-03-01K1RNH3SGEAF6T0X0BC4GMDH1.2048.jpg" caption="my old setup with stock parts" /> }}
 
 ## Social Media Posts
 
@@ -51,4 +51,4 @@ Feel free to comment, share, upvote, engage your little hearts out!
 
 ## Full Photo Gallery of Build Process
 
-{{ plopalbum(path="index-72177720328157156.pa.json") }}
+{{ <plopalbum path="index-72177720328157156.pa.json" /> }}

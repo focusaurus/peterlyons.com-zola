@@ -1,6 +1,6 @@
 [tools]
-node = "20.15.0"
-zola = "v0.21.0"
+node = "26.14.0"
+zola = "v0.23.6"
 
 [env]
 PORT = "9002"

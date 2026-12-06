@@ -7,7 +7,7 @@ So I've been using the squeezebox as my daily driver keyboard for two weeks now.
 
 ## Typing video
 
-{{ youtube(id="EgOgtf3WEmI") }}
+{{ <youtube id="EgOgtf3WEmI" /> }}
 
 ## The Home Corner Works
 

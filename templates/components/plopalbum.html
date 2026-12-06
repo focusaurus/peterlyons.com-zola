@@ -1,4 +1,5 @@
-{% set page_dir = page.relative_path | replace(from="index.md", to="") | trim_end_matches(pat="/") %}
+{% component plopalbum(path, @page) %}
+{% set page_dir = page.relative_path | replace(from="index.md", to="") | trim_end(pat="/") %}
 {% set full_path = "content/" ~ page_dir ~ "/" ~ path %}
 {% set photos = load_data(path=full_path) %}
 <div class="plop-album">
@@ -109,3 +110,4 @@
     })();
   </script>
 </div>
+{% endcomponent plopalbum %}

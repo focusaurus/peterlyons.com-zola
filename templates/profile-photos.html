@@ -7,7 +7,7 @@
 {{ page.content | safe }}
 <section class="profile-photos">
 {% for asset in page.assets | sort -%}
-  {% if asset is matching("[.](jpg|png)$") -%}
+  {% if asset is matching(pat="[.](jpg|png)$") -%}
     {% set image = resize_image(path=asset, width=800, height=800, op="fit") -%}
     {% set caption = load_data(path=asset ~ ".txt", required=false) -%}
     {% if caption is not string %}{% set caption="" -%}{% endif%}

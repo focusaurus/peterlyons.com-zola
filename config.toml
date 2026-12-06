@@ -7,7 +7,6 @@ build_search_index = false
 title = "Pete's Points"
 
 [markdown]
-highlight_code = false
 smart_punctuation = false
 
 [extra]

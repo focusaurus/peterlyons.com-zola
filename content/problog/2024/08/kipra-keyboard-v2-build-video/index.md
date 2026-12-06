@@ -31,7 +31,7 @@ Once again the great [PCBWay](https://www.pcbway.com/) was supportive enough to 
 
 I filmed a full build of my 3rd assembled kipra v2. Mostly this will be for my own reference if I do another iteration, but it's there if anyone wants to watch.
 
-{{ youtube(id="4qQcrFWpdw8") }}
+{{ <youtube id="4qQcrFWpdw8" /> }}
 
 ## Key Point: Solder Microcontroller First and Test Frequently
 

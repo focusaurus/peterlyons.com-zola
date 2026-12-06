@@ -11,4 +11,4 @@ So we ordered 10 prototype PCBs from [PCBWay](https://www.pcbway.com/), which ar
 
 Here's a video of us unboxing the circuit boards. Thanks for PCBWay for sponsoring this project and getting another hobbyist maker their first custom circuit board!
 
-{{ youtube(id="e6_CZNVCopc") }}
+{{ <youtube id="e6_CZNVCopc" /> }}

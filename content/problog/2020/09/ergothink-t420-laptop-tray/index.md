@@ -63,4 +63,4 @@ The icing on this cake was sort of a surprise. I can leave the whole tray/rig se
 
 ## Build Photo Gallery
 
-{{ plopalbum(path="index-72157715909104048.pa.json") }}
+{{ <plopalbum path="index-72157715909104048.pa.json" /> }}

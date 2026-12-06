@@ -1,5 +1,4 @@
 {% extends "layout.html" %}
-{% import "macros.html" as macros %}
 {% block style %}
 {{ super() }}
 {% endblock style %}
@@ -16,7 +15,7 @@ For example: 1 plus 2 plus 2 plus 1</textarea>
   <div class="total"></div>
 </div>
 <img src='/images/clue_bullets.png' alt='One plus two plus two plus one.' />
-{{ macros::youtube(id="O5ROhf5Soqs") }}
+{{ <youtube id="O5ROhf5Soqs" /> }}
 {% endblock body %}
 {% block scripts %}
 <script type="module" src="/plus-party/bundle.js"></script>

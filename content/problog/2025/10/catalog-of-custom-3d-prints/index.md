@@ -26,7 +26,7 @@ The easiest data I have at hand is my git repo of .FCStd FreeCAD project files. 
   - sun umbrella housing
   - bed frame bolt spacer replacement
 
-{{ figureplop(url="https://photos.peterlyons.com/2024/2024-06-09-01HZYWN80GDVKR4FA9QYZEGCW7.2048.jpg" caption="antique wash basin plug I duplicated") }}
+{{ <figureplop url="https://photos.peterlyons.com/2024/2024-06-09-01HZYWN80GDVKR4FA9QYZEGCW7.2048.jpg" caption="antique wash basin plug I duplicated" /> }}
 
 ## earliest projects
 
