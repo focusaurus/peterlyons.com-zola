@@ -8,10 +8,10 @@ testUri("/", {
     "Projects",
   ],
   selectors: [
-    "section.intro",
-    "header h1",
+    ".hero",
+    ".highlight",
     "main section.grid",
-    "header.grid h1",
+    "header h1",
     "nav.menu",
     ".license",
   ],
@@ -50,4 +50,4 @@ testUri("/deck.css", { match: ["background-color"] });
 testUri("/favicon.ico");
 testUri("/favicon.png");
 testUri("/humans.txt", { match: ["Netlify"] });
-testUri("/rss.xml", { match: ["Pete&#x27;s Points"] });
+testUri("/rss.xml", { match: ["Pete&#39;s Points"] });

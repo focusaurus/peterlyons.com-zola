@@ -13,4 +13,4 @@ IFS=$'\n\t'
 # ---- End unofficial bash strict mode boilerplate
 
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
-tap --disable-coverage tests/redirects-tap.js
+node --test tests/redirects.test.js

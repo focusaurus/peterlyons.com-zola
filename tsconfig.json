@@ -12,7 +12,7 @@
     "target": "es2022"
   },
   "exclude": [
-    "**/*.tap.ts",
+    "**/*.test.ts",
     "public/reveal.js",
     "static/reveal.js"
   ],
@@ -21,8 +21,5 @@
   ],
   "include": [
     "**/*.ts"
-  ],
-  "ts-node": {
-    "esm": true
-  }
+  ]
 }

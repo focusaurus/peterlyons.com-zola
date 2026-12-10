@@ -30,7 +30,7 @@ function main() {
     return;
   }
   textArea.select();
-  textArea.addEventListener("input", (e) => {
+  textArea.addEventListener("input", (_e) => {
     const numbers = parse(textArea.value);
     render(numbers);
     return true;

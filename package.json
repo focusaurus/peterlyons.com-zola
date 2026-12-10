@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "./scripts-container/build.sh",
-    "test": "find tests -name '*-tap.js' | xargs tap",
-    "lint": "eslint"
+    "test": "node --test 'code/**/*.test.ts' 'tests/**/*.test.js'",
+    "lint": "oxlint"
   },
   "repository": {
     "type": "git",
@@ -25,16 +25,13 @@
   "homepage": "https://github.com/focusaurus/peterlyons.com-zola#readme",
   "devDependencies": {
     "@tsconfig/node20": "20.1.11",
-    "@types/tap": "18.0.0",
     "cheerio": "1.2.0",
     "esbuild": "0.28.2",
     "eslint": "10.16.0",
-    "eslint-tap": "^2.0.1",
+    "oxlint": "^1.97.0",
     "serve-handler": "6.1.8",
     "slug": "12.0.1",
     "supertest": "7.3.2",
-    "tap": "21.8.1",
-    "ts-node": "github:TypeStrong/ts-node#main",
     "typescript": "6.0.3"
   },
   "dependencies": {

@@ -1,5 +1,5 @@
-import fs from "fs";
-import tap from "tap";
+import fs from "node:fs";
+import test from "node:test";
 import { request, testRedirects } from "./utils.js";
 
 function setup() {
@@ -9,12 +9,13 @@ function setup() {
   );
   console.log("setup running");
   redirects.split("\n").forEach(line => {
-    if (line.startsWith("#")) {
+    if (!line.trim() || line.startsWith("#")) {
       return;
     }
     const [from, to] = line.split(/\s/);
-    tap.test(`RSS redirect ${from} to ${to}`, async () => {
-      (await request())
+    test(`RSS redirect ${from} to ${to}`, async () => {
+      const req = await request();
+      await req
         .get(from)
         .expect(301)
         .expect("location", to);

@@ -1,9 +1,10 @@
+import assert from 'node:assert/strict';
+import { after, test } from 'node:test';
 import { promisify } from 'util';
 import * as cheerio from 'cheerio';
 import handler from 'serve-handler';
 import http from 'http';
 import supertest from 'supertest';
-import tap from 'tap';
 
 const uri = process.env.URI;
 function isValidUri(value) {
@@ -12,7 +13,7 @@ function isValidUri(value) {
 
 export const testRedirects = isValidUri(uri);
 let server;
-tap.teardown(() => server && server.close());
+after(() => server && server.close());
 
 function _uri(_server) {
   return `http://localhost:${_server.address().port}`;
@@ -50,17 +51,17 @@ export async function request() {
   return supertest(baseUri);
 }
 
-export async function testUri(
+export function testUri(
   uriPath,
   { description = "", selectors = [], match = [], code = 200 } = {}
 ) {
-  tap.test(description || uriPath, async test => {
+  test(description || uriPath, async () => {
     const req = await request();
     const res = await req.get(uriPath).expect(code);
     if (res.headers["content-type"].includes("text/html")) {
       const $ = cheerio.load(res.text);
       selectors.forEach(selector => {
-        test.ok(
+        assert.ok(
           $(selector).length > 0,
           `Path ${uriPath} missing selector ${selector}`
         );
@@ -68,7 +69,10 @@ export async function testUri(
     }
 
     match.forEach(_match => {
-      test.match(res.text, _match);
+      assert.ok(
+        res.text.includes(_match),
+        `Path ${uriPath} missing text ${_match}`
+      );
     });
   });
 }

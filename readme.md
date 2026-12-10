@@ -28,7 +28,7 @@
 
 ## How to run content tests
 
-We have some content smoke tests (using node-tap framework) that:
+We have some content smoke tests (using node's built-in test runner) that:
 
 - build the static site
 - start a transient web server to serve the files
@@ -39,27 +39,16 @@ We have some content smoke tests (using node-tap framework) that:
 ## How to run redirect integration tests
 
 - These should be run against a working server, which could be local development server, a netlify deploy preview, or production
-- `URI=http://localhost:3333 tap tests/redirects-tap.js`
+- `URI=http://localhost:3333 node --test tests/redirects.test.js`
 - or `bin/test-redirects.sh` for local development
 
 ## How to stub out a new blog post
 
-- `bin/new-post.sh "Post Title Goes Here"`
+- `mise run new-post "Post Title Goes Here"`
 
-## How to develop using docker
-
-- Install the prerequisites
-  - bash
-  - git
-  - docker
-- run `./bin/docker-run.sh bin/serve.sh`
-- Site is at [http://localhost:3333]() by default
-- For all the other development tasks, the docker version starts with `bin/docker-run.sh` then the script you would run locally.
-  - `bin/docker-run.sh bin/test.sh` for example
-  - 
 ## How to run javascript tests
 
-(container) `./scripts-container/build.sh && npm test`
+`npm test`
 
 ## How to update dependencies: npm
 
@@ -67,4 +56,4 @@ We have some content smoke tests (using node-tap framework) that:
 
 ## How to update zola
 
-Edit `ZOLA_VERSION` in `scripts-container/build.sh`
+`mise upgrade --bump`
