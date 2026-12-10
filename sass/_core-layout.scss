@@ -25,11 +25,28 @@ $pad: 1em;
     width: 100%;
   }
 
+  // Other text blocks also span the full column, left aligned,
+  // instead of shrinking to their content width and centering.
+  // Headings, images, and videos still center.
+  // Stretch rather than width: 100% so padding doesn't overflow.
+  ul,
+  ol,
+  dl,
+  pre,
+  form,
+  div,
+  section,
+  article,
+  header,
+  nav {
+    justify-self: stretch;
+  }
+
   // I don't like this but it's necessary to keep stuff like
   // the mailchimp div from overflowing the grid and forcing
-  // horizontal scrollbars
+  // horizontal scrollbars.
   * {
-    max-width: min(100%, 75ch);
+    max-width: 100%;
   }
 
   // Work around markdown wrapping images

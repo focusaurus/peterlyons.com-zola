@@ -1,31 +1,12 @@
 @use "fonts" as *;
 
 @layer page {
-  .intro {
-    img {
-      display: block;
-      margin: auto;
-    }
-
-    p {
-      text-align: center;
-      font-weight: bold;
-      margin-top: 1.5em;
-      margin-bottom: 1em;
-    }
-
-    .highlight {
-      font-weight: 400;
-      margin: auto;
-      text-align: center;
-    }
-  }
 
   img.hero {
     max-height: 300px;
   }
 
-  .intro .highlight {
+  .highlight {
     font-family: $header-font;
     font-size: 120%;
   }
