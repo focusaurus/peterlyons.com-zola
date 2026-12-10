@@ -3,6 +3,7 @@
 {{ super() }}
 {% endblock style %}
 {% block body %}
+<section class="grid">
 <h1>{{ page.title }}</h1>
 {{ page.content | safe }}
 <section class="profile-photos">
@@ -18,6 +19,7 @@
     <button class="copy-url" data-clipboard-target=".profile-photos .url-{{ loop.index }}">Copy URL 📋 </button>
     {%- endif %}
 {%- endfor %}
+</section>
 </section>
 {% endblock body %}
 {% block scripts %}

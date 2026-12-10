@@ -1,4 +1,5 @@
-@import "core/color";
+// Self-contained styles for reveal.js slide decks. Not part of screen.css.
+$link-color: #0a1122; // black pearl, matches the main site
 // override reveal.js/dist/theme/simple.scss variable since it's too big
 :root {
   --r-main-font-size: 32px;
@@ -45,7 +46,7 @@ code::selection {
     font-size: 0.5em;
 
     a {
-      color: $colorLink;
+      color: $link-color;
     }
   }
 }

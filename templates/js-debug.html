@@ -1,5 +1,6 @@
 {% extends "layout.html" %}
 {% block body %}
+<section class="grid">
 <h1>{{ page.title }}</h1>
 {{ page.content | safe }}
 <h1>Lab</h1>
@@ -9,6 +10,7 @@
 <button class="js-debug multipleAsync">Multiple Async Operations</button>
 <h1>Screencast Demos</h1>
 {{ <youtube id="b9KifHCZ0QM" /> }}
+</section>
 {% endblock body %}
 {% block scripts %}
 {{ super() }}

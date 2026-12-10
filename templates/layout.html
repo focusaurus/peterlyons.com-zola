@@ -52,13 +52,11 @@
     <button class="close-nav">&times;</button>
     {% include "partials/nav.html" -%}
   </nav>
+  <header class="grid">
+    <h1><a href="/">Peter Lyons</a></h1>
+  </header>
   <main>
-    <section class="grid">
-      <header>
-        <h1><a href="/">Peter Lyons</a></h1>
-      </header>
-      {% block body %}{% endblock body %}
-    </section>
+    {% block body %}{% endblock body %}
   </main>
   <footer class="grid">
     <nav>{% include "partials/nav.html" -%}</nav>

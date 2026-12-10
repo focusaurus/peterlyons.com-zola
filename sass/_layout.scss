@@ -12,23 +12,36 @@
     margin-bottom: 0.6em;
   }
 
-  section.grid {
+  // Opt-in centered column. Templates choose the element:
+  // section.grid for pages, article.grid for blog posts.
+  .grid {
     @include centered-column;
 
     // tidy-site centers grid items at their content width. This is a
     // text-heavy site, so text blocks span the full column, left aligned.
-    // Images and videos still center.
-    > :is(h1, h2, h3, h4, h5, h6, ul, ol, pre, header, article, section, nav, div, form) {
+    // Headings, images, and videos still center.
+    > :is(ul, ol, pre, header, article, section, nav, div, form) {
       justify-self: stretch;
+    }
+
+    // core caps every element at 75ch, but ch is measured in each element's
+    // own font, so smaller or monospace text (license, code blocks) ends up
+    // narrower than the column. The column itself is already capped at
+    // 75ch, so 100% is enough to prevent overflow.
+    * {
+      max-width: 100%;
     }
   }
 
-  footer.grid {
-    @include centered-column;
+  // The site name stays left aligned above its full-width underline,
+  // and the footer nav and license span the column.
+  header.grid > h1,
+  footer.grid > * {
+    justify-self: stretch;
+  }
 
-    > * {
-      justify-self: stretch;
-    }
+  header.grid {
+    padding-bottom: 0;
   }
 
   header {

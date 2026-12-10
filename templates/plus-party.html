@@ -3,6 +3,7 @@
 {{ super() }}
 {% endblock style %}
 {% block body %}
+<section class="grid">
 <h1>{{ page.title }}</h1>
 {{ page.content | safe }}
 <p>Paste some numbers into the box. It's OK if they have other text around them. All the numbers will be parsed out and totaled up for you.</p>
@@ -16,6 +17,7 @@ For example: 1 plus 2 plus 2 plus 1</textarea>
 </div>
 <img src='/images/clue_bullets.png' alt='One plus two plus two plus one.' />
 {{ <youtube id="O5ROhf5Soqs" /> }}
+</section>
 {% endblock body %}
 {% block scripts %}
 <script type="module" src="/plus-party/bundle.js"></script>

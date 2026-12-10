@@ -108,6 +108,7 @@ $sidebar-width: 11em;
   }
 
   @media (min-width: $sidebar-breakpoint) {
+    header.grid,
     main,
     footer.grid {
       margin-left: $sidebar-width;

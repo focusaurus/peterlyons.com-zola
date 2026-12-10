@@ -1,10 +1,12 @@
 {% extends "layout.html" %}
 {% block body %}
+<section class="grid">
 <section class="intro">
   <img class="hero" src="/profile-photos/pl-headshot-2025-02-crop.jpg" alt="Pete">
   <p class="highlight">Pragmatism on tap</p>
 </section>
 {{ section.content | safe }}
+</section>
 {% endblock body %}
 {% block scripts %}
 {{ super() }}

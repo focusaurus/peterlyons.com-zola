@@ -11,6 +11,7 @@ testUri("/", {
     "section.intro",
     "header h1",
     "main section.grid",
+    "header.grid h1",
     "nav.menu",
     ".license",
   ],
