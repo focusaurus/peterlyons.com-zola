@@ -1,19 +1,21 @@
-@import "core/color";
+@use "colors" as *;
 
-section.project {
-  padding: 0.5em;
-  margin-bottom: 1em;
-  h2 {
-    margin-top: 0;
+@layer page {
+  section.project {
+    padding: 0.5em;
+    margin-bottom: 1em;
+    h2 {
+      margin-top: 0;
+    }
+    &:nth-child(even) {
+      background-color: $brand-even-row;
+    }
+    &:nth-child(odd) {
+      background-color: $brand-odd-row;
+    }
   }
-  &:nth-child(even) {
-    background-color: $colorEvenRow;
-  }
-  &:nth-child(odd) {
-    background-color: $colorOddRow;
-  }
-}
 
-img.screenshot {
-  border: 2px dashed black;
+  img.screenshot {
+    border: 2px dashed black;
+  }
 }

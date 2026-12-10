@@ -1,31 +1,32 @@
-@import "./core/typography";
-@import "./core/color";
+@use "fonts" as *;
 
-.plus-party {
-  button {
-    padding: 0.5em;
-    float: right;
-  }
+@layer page {
+  .plus-party {
+    button {
+      padding: 0.5em;
+      float: right;
+    }
 
-  textarea {
-    width: 100%;
-    height: 8em;
-  }
+    textarea {
+      width: 100%;
+      height: 8em;
+    }
 
-  li {
-    list-style-type: none;
-    text-align: right;
-  }
+    li {
+      list-style-type: none;
+      text-align: right;
+    }
 
-  .total {
-    text-align: right;
-    margin-bottom: 1em;
-    font-size: 120%;
-    border-top: 2px solid black;
-  }
+    .total {
+      text-align: right;
+      margin-bottom: 1em;
+      font-size: 120%;
+      border-top: 2px solid black;
+    }
 
-  .total,
-  li {
-    font-family: $codeFont;
+    .total,
+    li {
+      font-family: $code-font;
+    }
   }
 }

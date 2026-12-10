@@ -1,35 +1,34 @@
 /* global document */
-const nav = document.querySelector("nav.site");
-const content = document.querySelector(".content");
+const nav = document.querySelector("nav.menu");
+const openButton = document.querySelector("button.open-nav");
 
-function toggleNav() {
-  nav.classList.toggle("open");
-  content.classList.toggle("navOpen");
+function openNav() {
+  nav.classList.add("open");
+  openButton.classList.add("open");
 }
 
-function closeNav(event) {
-  if (event.target.classList.contains("navMenuButton")) {
-    // this is the click of the nav menu button to open it.
-    // Disregard.
-    return;
-  }
+function closeNav() {
   nav.classList.remove("open");
-  content.classList.remove("navOpen");
+  openButton.classList.remove("open");
 }
 
-export default function start() {
-  document.querySelector(".navMenuButton").addEventListener("click", toggleNav);
-  document.querySelector("nav.site .close").addEventListener("click", closeNav);
-  document.addEventListener("click", closeNav);
-
-  let path = document.location.pathname;
-  const problog = "/problog/";
-  if (path.startsWith(problog)) {
-    path = path.substring(0, problog.length);
+openButton.addEventListener("click", openNav);
+// The overlay is full-screen, so any click in it (a link, the close button,
+// or empty space) closes it.
+nav.addEventListener("click", closeNav);
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closeNav();
   }
-  const selector = `nav a[href='${path}']`;
-  const navEls = document.querySelectorAll(selector);
-  Array.prototype.forEach.call(navEls, (el) => {
-    el.classList.add("current");
-  });
+});
+
+// Highlight nav links pointing at the current page.
+// Blog posts highlight the blog index link.
+let path = document.location.pathname;
+const problog = "/problog/";
+if (path.startsWith(problog)) {
+  path = problog;
 }
+document.querySelectorAll(`nav a[href='${path}']`).forEach((el) => {
+  el.classList.add("current");
+});

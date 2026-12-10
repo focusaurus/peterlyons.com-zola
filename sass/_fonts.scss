@@ -1,0 +1,41 @@
+$body-font: Lora, sans-serif;
+$header-font: Noto Serif, serif;
+$code-font: Inconsolata, monospace;
+
+@layer site {
+  html {
+    font-family: $body-font;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: $header-font;
+    font-weight: bold;
+  }
+
+  h1 {
+    font-size: 150%;
+  }
+
+  h2 {
+    font-size: 130%;
+  }
+
+  h3 {
+    font-size: 120%;
+  }
+
+  code,
+  pre {
+    font-family: $code-font;
+    line-height: 1.2;
+  }
+
+  figcaption {
+    font-weight: bold;
+  }
+}

@@ -1,5 +1,5 @@
 import { promisify } from 'util';
-import cheerio from 'cheerio';
+import * as cheerio from 'cheerio';
 import handler from 'serve-handler';
 import http from 'http';
 import supertest from 'supertest';

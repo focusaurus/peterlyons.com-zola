@@ -1,0 +1,17 @@
+// theme inspired by random color contrasts
+// https://botsin.space/@randomColorContrasts/112856275726324410
+@use "sass:color";
+
+$brand-background: #3d95d6; // curious blue
+$brand-primary: #0a1122; // black pearl
+$brand-link: $brand-primary;
+$brand-link-hover: color.adjust($brand-primary, $lightness: 25%);
+$brand-code: color.adjust($brand-primary, $lightness: 20%);
+$brand-code-background: $brand-background;
+$brand-code-block: $brand-background;
+$brand-code-block-background: $brand-primary;
+$brand-odd-row: color.adjust($brand-background, $lightness: 30%);
+$brand-even-row: color.adjust($brand-background, $lightness: 10%);
+$brand-nav-current: color.adjust($brand-background, $lightness: 40%);
+$brand-footer: color.adjust($brand-background, $lightness: 30%);
+$brand-contact-link: color.adjust($brand-background, $lightness: 40%);

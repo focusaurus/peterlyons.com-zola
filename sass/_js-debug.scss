@@ -1,4 +1,6 @@
-button.js-debug {
-  display: block;
-  margin-bottom: 2em;
+@layer page {
+  button.js-debug {
+    display: block;
+    margin-bottom: 2em;
+  }
 }

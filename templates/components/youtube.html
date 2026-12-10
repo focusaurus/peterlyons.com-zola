@@ -1,5 +1,4 @@
-{% component youtube(id) %}
-<div class="youtube-video-container">
-<iframe src="https://www.youtube-nocookie.com/embed/{{id}}" allowfullscreen></iframe>
-</div>
-{% endcomponent youtube %}
+{# Usage: {{ <youtube id="FEnRpy9Xfes" orientation="landscape" /> }} #}
+{% component youtube(id, orientation="landscape") -%}
+<iframe class="video-{{ orientation }}" src="https://www.youtube-nocookie.com/embed/{{ id }}" allowfullscreen></iframe>
+{%- endcomponent youtube %}

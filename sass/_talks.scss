@@ -1,18 +1,26 @@
-@import "core/color";
+@use "colors" as *;
 
-article.talk {
-  padding-left: 0.5em;
-  h2 {
-    margin-bottom: 0;
-  }
-  p {
+@layer page {
+  article.talk {
+    padding: 0.5em;
+    // Same gap between rows as the blog post list
     margin-bottom: 1em;
-    margin-top: 0;
-  }
-  &:nth-child(even) {
-    background-color: $colorEvenRow;
-  }
-  &:nth-child(odd) {
-    background-color: $colorOddRow;
+    h2 {
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+    p {
+      margin-bottom: 1em;
+      margin-top: 0;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+    &:nth-child(even) {
+      background-color: $brand-even-row;
+    }
+    &:nth-child(odd) {
+      background-color: $brand-odd-row;
+    }
   }
 }

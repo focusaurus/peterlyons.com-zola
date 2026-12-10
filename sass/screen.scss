@@ -1,96 +1,40 @@
-@import "core/reset";
-@import "core/color";
-@import "core/typography";
-@import "core/base-typography";
-@import "core/layout";
+// Files prefixed with "core-*" are site agnostic, copied as-is from
+// https://github.com/focusaurus/tidy-site. Don't edit them here.
 
-body {
-  background-color: $colorPrimaryBackground;
-  color: $colorPrimary;
-}
-button {
-  background-color: $colorOddRow;
-  color: $colorCode;
-  border-color: $colorCode;
-  border-radius: 0.4em;
-  font-weight: bold;
-  border: 4px;
-}
-button:focus {
-  outline: none;
-}
-button:disabled {
-  color: $colorPrimaryBackground;
-  border: none;
-}
-blockquote {
-  background-color: $colorCodeBackground;
-  padding: 0.5em 1em;
-}
-a {
-  color: $colorLink;
-}
-a:hover {
-  color: $colorLinkHover;
-  text-decoration: none;
-}
-em {
-  font-style: italic;
-}
+// Cascade layer order: core, site, page. Must come first.
+@use "core-layers";
+// https://necolas.github.io/normalize.css/
+@use "core-normalize";
+@use "core-layout";
+@use "core-fonts";
+@use "core-videos";
 
-figure ~ figure {
-  padding-top: 50px;
-}
+// Styles for this site overall
+@use "fonts";
+@use "layout";
+@use "navigation";
 
-h1,
-h2,
-h3 {
-  color: $colorHeader;
-}
-strong {
-  font-weight: bold;
-}
-li {
-  margin-left: 2em;
-}
-ul li {
-  list-style-type: disc;
-}
-ol li {
-  list-style-type: decimal;
-}
-pre:has(code), pre:has(code) code {
-  color: $colorCodeBlock;
-  background-color: $colorCodeBlockBackground;
-}
-code, pre {
-  color: $colorCode;
-  background-color: $colorCodeBackground;
-}
-pre {
-  margin: 1em 0;
-  overflow: auto;
-  padding: 1em;
-}
-.clear {
-  clear: both;
-}
-.none {
-  display: none;
-}
-.content.navOpen {
-  opacity: 0.5;
-}
+// Styles specific to a particular page or component
+@use "home";
+@use "blog";
+@use "career";
+@use "contact";
+@use "talks";
+@use "plus-party";
+@use "projects";
+@use "js-debug";
+@use "plopalbum";
 
-@import "home";
-@import "home-typography";
-@import 'core/blog/post-list';
-@import 'core/blog/view-post';
-@import "career";
-@import "contact";
-@import "talks";
-@import "plus-party";
-@import "projects";
-@import "js-debug";
-@import "youtube";
-@import "plopalbum";
+@layer site {
+  em {
+    font-style: italic;
+  }
+
+  .clear {
+    clear: both;
+  }
+
+  .none {
+    display: none;
+  }
+}

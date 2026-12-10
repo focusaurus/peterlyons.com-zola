@@ -1,0 +1,113 @@
+@use "core-layout" as *;
+@use "colors" as *;
+
+@layer site {
+  body {
+    background-color: $brand-background;
+    color: $brand-primary;
+  }
+
+  p {
+    margin: 0;
+    margin-bottom: 0.6em;
+  }
+
+  section.grid {
+    @include centered-column;
+
+    // tidy-site centers grid items at their content width. This is a
+    // text-heavy site, so text blocks span the full column, left aligned.
+    // Images and videos still center.
+    > :is(h1, h2, h3, h4, h5, h6, ul, ol, pre, header, article, section, nav, div, form) {
+      justify-self: stretch;
+    }
+  }
+
+  footer.grid {
+    @include centered-column;
+
+    > * {
+      justify-self: stretch;
+    }
+  }
+
+  header {
+    margin-bottom: 1em;
+
+    a {
+      display: block;
+      text-decoration: none;
+      color: $brand-primary;
+    }
+
+    h1 {
+      border-bottom: 3px solid $brand-primary;
+      letter-spacing: 0.3em;
+      line-height: 1.1;
+      padding-bottom: 0.5em;
+    }
+  }
+
+  a {
+    color: $brand-link;
+    &:hover {
+      color: $brand-link-hover;
+      text-decoration: none;
+    }
+  }
+
+  blockquote {
+    margin: 0 0 0.6em;
+    background-color: $brand-code-background;
+    padding: 0.5em 1em;
+  }
+
+  code,
+  pre {
+    color: $brand-code;
+    background-color: $brand-code-background;
+  }
+
+  pre {
+    margin: 0 0 0.6em;
+    overflow: auto;
+    padding: 1em;
+  }
+
+  pre:has(code),
+  pre:has(code) code {
+    color: $brand-code-block;
+    background-color: $brand-code-block-background;
+  }
+
+  figure {
+    margin: 0 0 1em;
+  }
+
+  figure ~ figure {
+    padding-top: 2em;
+  }
+
+  button {
+    background-color: $brand-odd-row;
+    color: $brand-code;
+    border: none;
+    border-radius: 0.4em;
+    font-weight: bold;
+    &:disabled {
+      color: $brand-background;
+    }
+  }
+
+  .license {
+    margin-top: 2em;
+    padding-top: 1em;
+    border-top: 1px solid $brand-footer;
+    color: $brand-footer;
+    font-size: 80%;
+
+    a {
+      color: $brand-footer;
+    }
+  }
+}

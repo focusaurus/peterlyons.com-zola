@@ -10,8 +10,8 @@ testUri("/", {
   selectors: [
     "section.intro",
     "header h1",
-    "body .content",
-    "nav.site",
+    "main section.grid",
+    "nav.menu",
     ".license",
   ],
 });

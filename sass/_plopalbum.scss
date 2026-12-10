@@ -1,49 +1,53 @@
-.plop-album {
-  margin: 2em 0;
-}
+@use "colors" as *;
 
-.album-viewer {
-  display: block;
-}
+@layer page {
+  .plop-album {
+    margin: 2em 0;
+  }
 
-.album-main {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
+  .album-viewer {
+    display: block;
+  }
 
-.album-photo {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
+  .album-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
 
-.album-caption {
-  margin-top: 1em;
-  text-align: center;
-  font-style: italic;
-}
+  .album-photo {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
 
-.album-controls {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 1em;
-  margin-top: 1em;
-}
+  .album-caption {
+    margin-top: 1em;
+    text-align: center;
+    font-style: italic;
+  }
 
-.album-btn {
-  padding: 0.25em 1em;
-  cursor: pointer;
-  border: none;
-  line-height: 1.2;
-}
+  .album-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    margin-top: 1em;
+  }
 
-.album-btn:hover:not(:disabled) {
-  background-color: $colorLinkHover;
-}
+  .album-btn {
+    padding: 0.25em 1em;
+    cursor: pointer;
+    border: none;
+    line-height: 1.2;
+  }
 
-.album-counter {
-  min-width: 5em;
-  text-align: center;
+  .album-btn:hover:not(:disabled) {
+    background-color: $brand-link-hover;
+  }
+
+  .album-counter {
+    min-width: 5em;
+    text-align: center;
+  }
 }

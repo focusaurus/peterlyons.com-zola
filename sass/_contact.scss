@@ -1,23 +1,25 @@
-@import "./core/color";
+@use "colors" as *;
 
-.contact a {
-  /* display: block; */
-  margin-bottom: 3rem;
+@layer page {
+  .contact a {
+    /* display: block; */
+    margin-bottom: 3rem;
 
-  &.email {
-    font-size: 3rem;
-    text-decoration: none;
+    &.email {
+      font-size: 3rem;
+      text-decoration: none;
+    }
   }
-}
 
-.contact {
-  th, td {
-    border: 1px solid $colorPrimary;
-    padding: 0 1em;
-    line-height: 2em;
-  }
-  
-  a {
-    color: $colorContactLink;
+  .contact {
+    th, td {
+      border: 1px solid $brand-primary;
+      padding: 0 1em;
+      line-height: 2em;
+    }
+    
+    a {
+      color: $brand-contact-link;
+    }
   }
 }

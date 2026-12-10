@@ -1,0 +1,3 @@
+// Declares cascade layer order. Must be the first module loaded so the
+// order is set before any layer is populated.
+@layer core, site, page;

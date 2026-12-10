@@ -47,22 +47,25 @@
 </head>
 
 <body>
-  <button class="navMenuButton">&equiv;</button>
-  {%- include "navigation.html" -%}
-  <div class="content">
-    <header>
-      <h1><a href="/">Peter Lyons</a></h1>
-    </header>
-    {% block body %}{% endblock body %}
-    <footer class="navigationHorizontal" role="contentinfo">
-      {%- include "navigation.html" -%}
-    </footer>
-    <footer class="license" role="contentinfo">
-      <p>This work is licensed under a<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">&nbsp;Creative Commons Attribution-ShareAlike 3.0 Unported License.</a></p>
-    </footer>
-  </div>
+  <button class="open-nav">&equiv;</button>
+  <nav class="menu">
+    <button class="close-nav">&times;</button>
+    {% include "partials/nav.html" -%}
+  </nav>
+  <main>
+    <section class="grid">
+      <header>
+        <h1><a href="/">Peter Lyons</a></h1>
+      </header>
+      {% block body %}{% endblock body %}
+    </section>
+  </main>
+  <footer class="grid">
+    <nav>{% include "partials/nav.html" -%}</nav>
+    <p class="license">This work is licensed under a<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">&nbsp;Creative Commons Attribution-ShareAlike 3.0 Unported License.</a></p>
+  </footer>
   {% block scripts %}
-  <script type="module" async>import navigationStart from "/navigation.js";navigationStart();</script>
+  <script src="/navigation.js"></script>
   {% endblock scripts %}
 </body>
 </html>

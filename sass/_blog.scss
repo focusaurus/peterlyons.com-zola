@@ -1,0 +1,68 @@
+@use "colors" as *;
+@use "fonts" as *;
+
+@layer page {
+  #subscribe {
+    display: block;
+  }
+
+  .posts {
+    margin-top: 2em;
+  }
+
+  .post {
+    display: grid;
+    grid-template-columns: 100%;
+    justify-items: center;
+    &:nth-child(even) {
+      background-color: $brand-even-row;
+    }
+    &:nth-child(odd) {
+      background-color: $brand-odd-row;
+    }
+    margin-bottom: 1em;
+  }
+
+  .postTitle {
+    text-decoration: none;
+    font-weight: bold;
+    font-family: $header-font;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .postDate {
+    width: 100%;
+    text-align: center;
+    font-size: 90%;
+  }
+
+  article {
+    img {
+      display: block;
+    }
+
+    .date {
+      width: 100%;
+      text-align: right;
+    }
+  }
+
+  nav.blog {
+    margin-top: 2em;
+
+    li {
+      list-style-type: none;
+      margin-top: 1em;
+    }
+  }
+
+  #toggleComments {
+    border: none;
+    cursor: pointer;
+    margin-top: 2em;
+    padding: 0.2em;
+  }
+}

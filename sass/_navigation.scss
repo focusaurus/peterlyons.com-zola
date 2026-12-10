@@ -1,0 +1,128 @@
+@use "colors" as *;
+
+$big: 48px;
+// Wide enough for the sidebar nav plus the full centered column
+$sidebar-breakpoint: 64em;
+$sidebar-width: 11em;
+
+@layer site {
+  button.open-nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    margin-right: 5px;
+    border: none;
+    font-size: $big;
+    font-weight: normal;
+    color: $brand-primary;
+    background: transparent;
+    line-height: 0.8em;
+    text-decoration: none;
+    // Necessary to be above certain third party content
+    z-index: 1;
+    &:hover {
+      cursor: pointer;
+    }
+    &.open {
+      display: none;
+    }
+    @media (min-width: $sidebar-breakpoint) {
+      display: none;
+    }
+  }
+
+  nav.menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    display: none;
+    background-color: $brand-background;
+    z-index: 1;
+    opacity: 95%;
+
+    button.close-nav {
+      position: absolute;
+      top: 0;
+      right: 5px;
+      line-height: 0.8em;
+      border: none;
+      background: transparent;
+      color: $brand-primary;
+      font-size: $big;
+      font-weight: normal;
+      &:hover {
+        cursor: pointer;
+      }
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: $brand-primary;
+      font-size: 150%;
+      &:hover {
+        background-color: $brand-odd-row;
+      }
+      &.current {
+        font-weight: bold;
+        color: $brand-nav-current;
+      }
+    }
+
+    &.open {
+      display: grid;
+      height: 100vh;
+      width: 100vw;
+      grid-template-columns: 1fr;
+      place-items: stretch;
+    }
+
+    // Large screens: always-visible sidebar, no hamburger
+    @media (min-width: $sidebar-breakpoint) {
+      display: block;
+      right: auto;
+      left: 0;
+      width: $sidebar-width;
+      padding: 2em 0 0 1em;
+      opacity: 100%;
+
+      button.close-nav {
+        display: none;
+      }
+
+      a {
+        display: block;
+        font-size: 90%;
+        line-height: 1.8;
+        &:hover {
+          background-color: transparent;
+          color: $brand-link-hover;
+        }
+        &.current::before {
+          content: "\232a\00a0";
+        }
+      }
+    }
+  }
+
+  @media (min-width: $sidebar-breakpoint) {
+    main,
+    footer.grid {
+      margin-left: $sidebar-width;
+    }
+
+    footer nav {
+      display: none;
+    }
+  }
+
+  footer nav {
+    a {
+      text-decoration: none;
+      display: block;
+      line-height: 200%;
+    }
+  }
+}
